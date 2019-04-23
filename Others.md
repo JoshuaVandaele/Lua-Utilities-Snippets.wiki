@@ -10,4 +10,4 @@ Arguments: String
 _Remake of loadstring for Lua 5.3_
 * `isType`   
 Arguments: obj, string   
-_Shortcut for `type(obj) == string`
+_Shortcut for `type(obj) == string`_
