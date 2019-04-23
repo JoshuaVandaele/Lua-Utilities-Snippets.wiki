@@ -1,4 +1,4 @@
 # Math library
 * `math.mix()`
 Arguments: int
-Mixs ints randomly
+Mixes ints randomly
