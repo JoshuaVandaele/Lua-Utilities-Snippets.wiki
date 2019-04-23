@@ -1,13 +1,13 @@
 # Console Lib
 * `console.log()`  
 Arguments: Type, String (String, Sring)
-_Logs something to the console with the time and date
+_Logs something to the console with the time and date_
 * `console.slowPrint()`  
 Arguments: String  
-_Prints someting slowly_
+_Prints something slowly_
 * `console.slowWrite()`  
 Arguments: String  
-_Writes someting slowly_
+_Writes something slowly_
 * `console.error()`  
 Arguments: error, message, additional infos
 _Erroring with additional arguments_
